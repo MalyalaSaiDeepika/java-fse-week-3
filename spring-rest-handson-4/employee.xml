@@ -1,0 +1,18 @@
+<employees>
+    <employee>
+        <id>1</id>
+        <name>Deepika</name>
+        <salary>50000</salary>
+        <permanent>true</permanent>
+        <department>
+            <id>101</id>
+            <name>IT</name>
+        </department>
+        <skills>
+            <skill>
+                <id>1</id>
+                <name>Java</name>
+            </skill>
+        </skills>
+    </employee>
+</employees>

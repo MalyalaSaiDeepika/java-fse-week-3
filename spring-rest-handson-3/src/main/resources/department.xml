@@ -1,0 +1,23 @@
+<departments>
+
+    <department>
+        <id>1</id>
+        <name>IT</name>
+    </department>
+
+    <department>
+        <id>2</id>
+        <name>HR</name>
+    </department>
+
+    <department>
+        <id>3</id>
+        <name>Finance</name>
+    </department>
+
+    <department>
+        <id>4</id>
+        <name>Admin</name>
+    </department>
+
+</departments>
